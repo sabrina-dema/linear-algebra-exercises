@@ -76,7 +76,7 @@ $$\sim \begin{pmatrix} 1 & 0 & -13 & -13 & 10 \\ 0 & 1 & 6 & 5 & -4 \\ 0 & 0 & -
 
 Here $x_1, x_2, x_3$ are **leading variables** and $x_4 = c_4 \in \mathbb{R}$ is the **free variable**. Solving for the leading variables gives the general solution set:
 
-$$Z(S) = \{ (231 + 286c_4,\ -106 - 131c_4,\ 17 + 21c_4,\ c_4) \mid c_4 \in \mathbb{R} \}$$
+$$Z(S) = \lbrace (231 + 286c_4,\ -106 - 131c_4,\ 17 + 21c_4,\ c_4) \mid c_4 \in \mathbb{R} \rbrace$$
 
 ---
 
@@ -112,7 +112,7 @@ $$\sim \begin{pmatrix} 1 & 1 & 1 & 1 & 2 \\ 0 & 1 & -1 & 1 & 2 \\ 0 & 0 & 2 & -2
 
 Setting the free variable $x_4 = c_4 \in \mathbb{R}$ gives the general solution set:
 
-$$Z(S) = \{ (2 - 2c_4,\ 1,\ -1 + c_4,\ c_4) \mid c_4 \in \mathbb{R} \}$$
+$$Z(S) = \lbrace (2 - 2c_4,\ 1,\ -1 + c_4,\ c_4) \mid c_4 \in \mathbb{R} \rbrace$$
 
 ---
 
@@ -129,7 +129,7 @@ $$\begin{pmatrix} 1 & 2 & 3 & 1 & 3 \\ 0 & 2 & 4 & 1 & 1 \\ 0 & 0 & 0 & 1 & 0 \\
 * **Case 1 ($\lambda \neq \frac{5}{2}$):** The last row reads $0 = 2\lambda - 5 \neq 0$, so the system is **inconsistent**.
 * **Case 2 ($\lambda = \frac{5}{2}$):** Removing the zero row leaves $x_1, x_2, x_4$ as leading variables and $x_3 = c_3 \in \mathbb{R}$ as a free variable:
 
-$$Z(S) = \left\{ \left(2 + c_3,\ \frac{1}{2}(1 - 4c_3),\ c_3,\ 0\right) \mid c_3 \in \mathbb{R} \right\}$$
+$$Z(S) = \lbrace (2 + c_3,\ \frac{1}{2}(1 - 4c_3),\ c_3,\ 0) \mid c_3 \in \mathbb{R} \rbrace$$
 
 ---
 
@@ -145,9 +145,9 @@ $$\begin{pmatrix} 1 & 2 & -3 & 4 \\ 4 & 1 & 2 & 2 \\ 4 & 1 & \lambda^2 - 14 & \l
 * **Case 1 ($\lambda = -4$):** Last row becomes $(0 \quad 0 \quad 0 \mid -8)$, so the system is **inconsistent** (no solution).
 * **Case 2 ($\lambda = 4$):** Last row becomes all zeros; setting $x_3 = c_3 \in \mathbb{R}$ gives **infinitely many solutions**:
 
-$$Z(S) = \{ (-c_3,\ 2 + 2c_3,\ c_3) \mid c_3 \in \mathbb{R} \}$$
+$$Z(S) = \lbrace (-c_3,\ 2 + 2c_3,\ c_3) \mid c_3 \in \mathbb{R} \rbrace$$
 
-* **Case 3 ($\lambda \notin \{-4, 4\}$):** $\lambda^2 - 16 = (\lambda - 4)(\lambda + 4) \neq 0$, giving a **unique solution**:
+* **Case 3 ($\lambda \notin \lbrace -4, 4 \rbrace$):** $\lambda^2 - 16 = (\lambda - 4)(\lambda + 4) \neq 0$, giving a **unique solution**:
 
 $$x_3 = \frac{\lambda - 4}{\lambda^2 - 16} = \frac{1}{\lambda + 4}, \quad x_2 = 2 + \frac{2}{\lambda + 4} = \frac{2\lambda + 10}{\lambda + 4}, \quad x_1 = \frac{1}{\lambda + 4}$$
 
@@ -167,9 +167,9 @@ Factoring $2 - \lambda - \lambda^2 = -(\lambda - 1)(\lambda + 2)$:
 * **Case 1 ($\lambda = -2$):** Last row is $(0 \quad 0 \quad 0 \mid 3)$, so the system is **inconsistent**.
 * **Case 2 ($\lambda = 1$):** Both bottom rows vanish; setting $x_2 = c_2, x_3 = c_3 \in \mathbb{R}$ gives:
 
-$$Z(S) = \{ (1 - c_2 - c_3,\ c_2,\ c_3) \mid c_2, c_3 \in \mathbb{R} \}$$
+$$Z(S) = \lbrace (1 - c_2 - c_3,\ c_2,\ c_3) \mid c_2, c_3 \in \mathbb{R} \rbrace$$
 
-* **Case 3 ($\lambda \notin \{-2, 1\}$):** Unique solution:
+* **Case 3 ($\lambda \notin \lbrace -2, 1 \rbrace$):** Unique solution:
 
 $$x_1 = x_2 = x_3 = \frac{1 - \lambda}{(1 - \lambda)(\lambda + 2)} = \frac{1}{\lambda + 2}$$
 
@@ -205,7 +205,7 @@ $$\begin{cases} x - 2y = 1 \\ x - y + az = 2 \\ ay + 9z = b \end{cases}$$
 
 $$\begin{pmatrix} 1 & -2 & 0 & 1 \\ 1 & -1 & a & 2 \\ 0 & a & 9 & b \end{pmatrix} \xrightarrow{R_2 \to R_2 - R_1} \begin{pmatrix} 1 & -2 & 0 & 1 \\ 0 & 1 & a & 1 \\ 0 & a & 9 & b \end{pmatrix} \xrightarrow{R_3 \to R_3 - aR_2} \begin{pmatrix} 1 & -2 & 0 & 1 \\ 0 & 1 & a & 1 \\ 0 & 0 & 9 - a^2 & b - a \end{pmatrix}$$
 
-* **Case 1 ($a \notin \{-3, 3\}$):** $9 - a^2 \neq 0$, yielding a **unique solution**:
+* **Case 1 ($a \notin \lbrace -3, 3 \rbrace$):** $9 - a^2 \neq 0$, yielding a **unique solution**:
 
 $$z = \frac{b - a}{9 - a^2}, \quad y = 1 - \frac{a(b - a)}{9 - a^2}, \quad x = 3 - \frac{2a(b - a)}{9 - a^2}$$
 
@@ -213,10 +213,10 @@ $$z = \frac{b - a}{9 - a^2}, \quad y = 1 - \frac{a(b - a)}{9 - a^2}, \quad x = 3
   * If $b \neq 3$: **Inconsistent**.
   * If $b = 3$: Setting $z = c \in \mathbb{R}$ gives:
 
-$$Z(S) = \{ (3 - 6c,\ 1 - 3c,\ c) \mid c \in \mathbb{R} \}$$
+$$Z(S) = \lbrace (3 - 6c,\ 1 - 3c,\ c) \mid c \in \mathbb{R} \rbrace$$
 
 * **Case 3 ($a = -3$):** Last row is $(0 \quad 0 \quad 0 \mid b + 3)$:
   * If $b \neq -3$: **Inconsistent**.
   * If $b = -3$: Setting $z = c \in \mathbb{R}$ gives:
 
-$$Z(S) = \{ (3 + 6c,\ 1 + 3c,\ c) \mid c \in \mathbb{R} \}$$
+$$Z(S) = \lbrace (3 + 6c,\ 1 + 3c,\ c) \mid c \in \mathbb{R} \rbrace$$
