@@ -59,25 +59,27 @@ x + 2y + z = 3 \\\\
 \end{cases}$$
 
 **Solution:**
+* **Step 1:** Apply $R_2 \to R_2 - 2R_1$ and $R_3 \to R_3 - 3R_1$.
+* **Step 2:** Apply $R_3 \to R_3 + 8R_2$, then scale $R_3 \to -\frac{1}{28}R_3$.
 
 $$\begin{pmatrix}
 1 & 2 & 1 & 3 \\\\
 2 & 5 & -1 & -4 \\\\
 3 & -2 & -1 & 5
 \end{pmatrix}
-\xrightarrow{\substack{R_2 \to R_2 - 2R_1 \\\\ R_3 \to R_3 - 3R_1}}
+\sim
 \begin{pmatrix}
 1 & 2 & 1 & 3 \\\\
 0 & 1 & -3 & -10 \\\\
 0 & -8 & -4 & -4
 \end{pmatrix}
-\xrightarrow{R_3 \to R_3 + 8R_2}
+\sim
 \begin{pmatrix}
 1 & 2 & 1 & 3 \\\\
 0 & 1 & -3 & -10 \\\\
 0 & 0 & -28 & -84
 \end{pmatrix}
-\xrightarrow{R_3 \to -\frac{1}{28}R_3}
+\sim
 \begin{pmatrix}
 1 & 2 & 1 & 3 \\\\
 0 & 1 & -3 & -10 \\\\
@@ -109,6 +111,9 @@ x_1 + 2x_2 - x_3 - 3x_4 = 2 \\\\
 \end{cases}$$
 
 **Solution:**
+* **Step 1:** Apply $R_2 \to R_2 - 2R_1$, $R_3 \to R_3 - 3R_1$, and $R_4 \to R_4 - 2R_1$.
+* **Step 2:** Apply $R_1 \to R_1 - 2R_2$, $R_3 \to R_3 - 2R_2$, $R_4 \to R_4 + 3R_2$, and drop the zero row.
+* **Step 3:** Apply $R_1 \to R_1 - 13R_3$, $R_2 \to R_2 + 6R_3$, and $R_3 \to -R_3$.
 
 $$\begin{pmatrix}
 1 & 2 & -1 & -3 & 2 \\\\
@@ -116,22 +121,20 @@ $$\begin{pmatrix}
 3 & 8 & 9 & 1 & -2 \\\\
 2 & 1 & -21 & 0 & -1
 \end{pmatrix}
-\xrightarrow{\substack{R_2 \to R_2 - 2R_1 \\\\ R_3 \to R_3 - 3R_1 \\\\ R_4 \to R_4 - 2R_1}}
+\sim
 \begin{pmatrix}
 1 & 2 & -1 & -3 & 2 \\\\
 0 & 1 & 6 & 5 & -4 \\\\
 0 & 2 & 12 & 10 & -8 \\\\
 0 & -3 & -19 & 6 & -5
-\end{pmatrix}$$
-
-Eliminating below and above the second pivot ($R_1 \to R_1 - 2R_2$, $R_3 \to R_3 - 2R_2$, $R_4 \to R_4 + 3R_2$) and removing the zero row:
-
-$$\sim \begin{pmatrix}
+\end{pmatrix}
+\sim
+\begin{pmatrix}
 1 & 0 & -13 & -13 & 10 \\\\
 0 & 1 & 6 & 5 & -4 \\\\
 0 & 0 & -1 & 21 & -17
 \end{pmatrix}
-\xrightarrow{\substack{R_1 \to R_1 - 13R_3 \\\\ R_2 \to R_2 + 6R_3 \\\\ R_3 \to -R_3}}
+\sim
 \begin{pmatrix}
 1 & 0 & 0 & -286 & 231 \\\\
 0 & 1 & 0 & 131 & -106 \\\\
@@ -156,46 +159,35 @@ x + 3y + 2z = 5 \\\\
 \end{cases}$$
 
 **Solution:**
+* **Step 1:** Swap $R_1 \leftrightarrow R_2$, then apply $R_2 \to R_2 - 2R_1$ and $R_3 \to R_3 - 2R_1$.
+* **Step 2:** Swap $R_2 \leftrightarrow R_3$, then apply $R_3 \to R_3 - 2R_2$.
+* **Step 3:** Scale $R_3 \to -R_3$ and apply $R_1 \to R_1 - 2R_3 - 3R_2$.
 
 $$\begin{pmatrix}
 2 & 8 & 3 & 2 \\\\
 1 & 3 & 2 & 5 \\\\
 2 & 7 & 4 & 8
 \end{pmatrix}
-\xrightarrow{R_1 \leftrightarrow R_2}
-\begin{pmatrix}
-1 & 3 & 2 & 5 \\\\
-2 & 8 & 3 & 2 \\\\
-2 & 7 & 4 & 8
-\end{pmatrix}
-\xrightarrow{\substack{R_2 \to R_2 - 2R_1 \\\\ R_3 \to R_3 - 2R_1}}
+\sim
 \begin{pmatrix}
 1 & 3 & 2 & 5 \\\\
 0 & 2 & -1 & -8 \\\\
 0 & 1 & 0 & -2
-\end{pmatrix}$$
-
-$$\xrightarrow{R_2 \leftrightarrow R_3}
-\begin{pmatrix}
-1 & 3 & 2 & 5 \\\\
-0 & 1 & 0 & -2 \\\\
-0 & 2 & -1 & -8
 \end{pmatrix}
-\xrightarrow{R_3 \to R_3 - 2R_2}
+\sim
 \begin{pmatrix}
 1 & 3 & 2 & 5 \\\\
 0 & 1 & 0 & -2 \\\\
 0 & 0 & -1 & -4
-\end{pmatrix}$$
-
-Continuing with Gauss-Jordan upward elimination ($R_3 \to -R_3$, then $R_1 \to R_1 - 2R_3 - 3R_2$):
-
-$$\sim \begin{pmatrix}
+\end{pmatrix}
+\sim
+\begin{pmatrix}
 1 & 0 & 0 & 3 \\\\
 0 & 1 & 0 & -2 \\\\
 0 & 0 & 1 & 4
-\end{pmatrix}
-\implies (x, y, z) = (3, -2, 4)$$
+\end{pmatrix}$$
+
+Thus, the unique solution is $(x, y, z) = (3, -2, 4)$.
 
 ---
 
@@ -209,39 +201,28 @@ x_1 + x_2 + x_3 + x_4 = 2
 \end{cases}$$
 
 **Solution:**
+* **Step 1:** Swap $R_1 \leftrightarrow R_3$, apply $R_2 \to R_2 - R_1$, then scale $R_2 \to -\frac{1}{2}R_2$.
+* **Step 2:** Apply $R_3 \to R_3 - R_2$, then scale $R_3 \to \frac{1}{2}R_3$.
+* **Step 3:** Apply $R_2 \to R_2 + R_3$ and $R_1 \to R_1 - R_3 - R_2$.
 
 $$\begin{pmatrix}
 0 & 1 & 1 & -1 & 0 \\\\
 1 & -1 & 3 & -1 & -2 \\\\
 1 & 1 & 1 & 1 & 2
 \end{pmatrix}
-\xrightarrow{R_1 \leftrightarrow R_3}
+\sim
 \begin{pmatrix}
-1 & 1 & 1 & 1 & 2 \\\\
-1 & -1 & 3 & -1 & -2 \\\\
-0 & 1 & 1 & -1 & 0
-\end{pmatrix}
-\xrightarrow{R_2 \to R_2 - R_1}
-\begin{pmatrix}
-1 & 1 & 1 & 1 & 2 \\\\
-0 & -2 & 2 & -2 & -4 \\\\
-0 & 1 & 1 & -1 & 0
-\end{pmatrix}$$
-
-Scaling $R_2 \to -\frac{1}{2}R_2$, eliminating $R_3 \to R_3 - R_2$, and applying Gauss-Jordan upward elimination:
-
-$$\sim \begin{pmatrix}
 1 & 1 & 1 & 1 & 2 \\\\
 0 & 1 & -1 & 1 & 2 \\\\
-0 & 0 & 2 & -2 & -2
+0 & 1 & 1 & -1 & 0
 \end{pmatrix}
-\xrightarrow{R_3 \to \frac{1}{2}R_3}
+\sim
 \begin{pmatrix}
 1 & 1 & 1 & 1 & 2 \\\\
 0 & 1 & -1 & 1 & 2 \\\\
 0 & 0 & 1 & -1 & -1
 \end{pmatrix}
-\xrightarrow{\substack{R_2 \to R_2 + R_3 \\\\ R_1 \to R_1 - R_3 - R_2}}
+\sim
 \begin{pmatrix}
 1 & 0 & 0 & 2 & 2 \\\\
 0 & 1 & 0 & 0 & 1 \\\\
@@ -291,13 +272,14 @@ x_1 + 2x_2 - 3x_3 = 4 \\\\
 \end{cases}$$
 
 **Solution:**
+Applying $R_2 \to R_2 - 4R_1$ and then $R_3 \to R_3 - R_2$:
 
 $$\begin{pmatrix}
 1 & 2 & -3 & 4 \\\\
 4 & 1 & 2 & 2 \\\\
 4 & 1 & \lambda^2 - 14 & \lambda - 2
 \end{pmatrix}
-\xrightarrow{\substack{R_2 \to R_2 - 4R_1 \\\\ R_3 \to R_3 - R_2}}
+\sim
 \begin{pmatrix}
 1 & 2 & -3 & 4 \\\\
 0 & -7 & 14 & -14 \\\\
@@ -391,19 +373,20 @@ ay + 9z = b
 \end{cases}$$
 
 **Solution:**
+Applying $R_2 \to R_2 - R_1$ and then $R_3 \to R_3 - aR_2$:
 
 $$\begin{pmatrix}
 1 & -2 & 0 & 1 \\\\
 1 & -1 & a & 2 \\\\
 0 & a & 9 & b
 \end{pmatrix}
-\xrightarrow{R_2 \to R_2 - R_1}
+\sim
 \begin{pmatrix}
 1 & -2 & 0 & 1 \\\\
 0 & 1 & a & 1 \\\\
 0 & a & 9 & b
 \end{pmatrix}
-\xrightarrow{R_3 \to R_3 - aR_2}
+\sim
 \begin{pmatrix}
 1 & -2 & 0 & 1 \\\\
 0 & 1 & a & 1 \\\\
